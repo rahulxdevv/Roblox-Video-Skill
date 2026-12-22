@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Models, voices, renders and temporary captures are never committed
+models/
+*.onnx
+*.bin
+*.wav
+frames/
+out/
+*.partial.jpg
+
+# Local secrets and agent state
+.env
+.env.*
+*.key
+*.pem
+.gemini/
+.claude/
+.codex/
+.agents/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

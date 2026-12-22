@@ -1,0 +1,7 @@
+-r requirements-audio.txt
+Pillow>=10
+requests>=2.31
+kokoro-onnx>=0.4
+faster-whisper>=1
+onnxruntime>=1.17
+pywin32>=306; sys_platform == "win32"
